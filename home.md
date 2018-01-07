@@ -6,7 +6,7 @@ Note é um gerenciador de senhas desenvolvido em com o uso de Java JDK1.8 e banc
 
 ## Configurar Banco para utilização do sistema
 
-Personalizar o arquivo [BD.java](https://github.com/ksioroger/Note/blob/master/src/persistência/BD.java), que se encontra na pasta _/src/persistência/_ com o **_endereço do banco_**, **_usuário_** e **_senha_**, ou prepare seu sistema para acessar o banco com as configurações já disponibilizadas, no exemplo abaixo.
+Personalizar o arquivo [BD.java](https://github.com/ksioroger/Note/blob/master/src/persistência/BD.java), que se encontra na pasta _/src/persistência/_ com o **_endereço do banco_**, **_usuário_** e **_senha_**, ou prepare seu sistema para acessar o banco com as configurações já disponibilizadas, no [exemplo](https://github.com/ksioroger/Note/blob/master/src/criarBanco.sql).
 
 Pode-se obter a lista completa de comandos acessando o arquivo [criarBanco.sql](https://github.com/ksioroger/Note/blob/master/src/criarBanco.sql).
 
