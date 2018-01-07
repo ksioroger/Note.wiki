@@ -1,0 +1,55 @@
+# Bem vindo ao Wiki do Note!
+
+Note é um gerenciador de senhas desenvolvido em com o uso de Java JDK1.8 e banco de dados Mysql Ver 8.42 Distrib 5.5.57, para Win64 na porta TCP 3306.
+
+* Classe Principal interfaces.Note
+
+## Configurar Banco para utilização do sistema
+
+Personalizar o arquivo [BD.java](https://github.com/ksioroger/Note/blob/master/src/persistência/BD.java), que se encontra na pasta _/src/persistência/_ com o **_endereço do banco_**, **_usuário_** e **_senha_**, ou prepare seu sistema para acessar o banco com as configurações já disponibilizadas, no exemplo abaixo.
+
+Pode-se obter a lista completa de comandos acessando o arquivo [criarBanco.sql](https://github.com/ksioroger/Note/blob/master/src/criarBanco.sql).
+
+## Lista de comandos básicos, para configurar o banco
+
+1. Logue-se como **root**
+
+   `mysql -u root -p`
+
+2. Crie o usuário **note**
+
+   `create user note@localhost identified by 'note';`
+
+3. Forneça as permissões
+
+   `grant all privileges on *.* to note@localhost;`
+
+4. Atualize
+
+   `flush privileges;`
+
+5. Saia
+
+   `exit;`
+
+6. Crie o banco **note**
+
+   `CREATE DATABASE IF NOT EXISTS note;`
+
+7. Selecione o banco
+
+   `USE note;`
+
+8. Crie a a tabela **senhas**
+
+   `CREATE TABLE  IF NOT EXISTS senhas (
+	id  INTEGER AUTO_INCREMENT,
+	nome CHAR(30) NOT NULL,
+	usuario VARCHAR(50) NOT NULL,
+	senha VARCHAR(50) NOT NULL,
+	PRIMARY KEY (id)
+);`
+
+## Executar
+
+Para executar o sistema no netbeans basta definir **_interfaces.Note_** como a classe principal e clicar F6, ou Menu Executar e opção Executar.
