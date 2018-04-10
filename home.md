@@ -63,4 +63,5 @@ Pode-se obter a lista completa de comandos acessando o arquivo [criarBanco.sql](
 ## Executar
 
 Para executar o sistema no netbeans basta definir **_interfaces.Login_** como a classe principal e clicar F6, ou Menu Executar e opção Executar.
+
 Caso deseje apenas executar o software sem a necessidade de uma IDE, pode-se usar o projeto já compilado em **_.jar_**, que se encontra em **_/dist/_**, pode se obter apenas o arquivo [Note.jar](https://github.com/ksioroger/Note/raw/master/dist/Note.jar), caso prefira é possível baixar um arquivo **_.zip_** que contém o **_.jar_** [aqui](https://github.com/ksioroger/Note/raw/master/dist/Note.zip).
