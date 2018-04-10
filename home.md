@@ -1,8 +1,8 @@
-# Bem vindo ao Wiki do Note!
+# Bem vindo ao Wiki do Note F5enha!
 
-Note é um gerenciador de senhas desenvolvido em com o uso de Java JDK1.8 e banco de dados Mysql Ver 8.42 Distrib 5.5.57, para Win64 na porta TCP 3306.
+Note F5enha é um gerenciador de senhas desenvolvido em com o uso de Java JDK1.8 e banco de dados Mysql Ver 8.42 na porta TCP 3306.
 
-* Classe Principal interfaces.Note
+* Classe Principal interfaces.Login
 
 ## Configurar Banco para utilização do sistema
 
@@ -40,6 +40,16 @@ Pode-se obter a lista completa de comandos acessando o arquivo [criarBanco.sql](
 
    `USE note;`
 
+8. Crie a a tabela **usuarios**
+
+   `CREATE TABLE  IF NOT EXISTS usuarios (
+	id  INTEGER AUTO_INCREMENT,
+	chave CHAR(16) NOT NULL,
+	usuario VARCHAR(50) NOT NULL,
+	senha VARCHAR(50) NOT NULL,
+	PRIMARY KEY (id)
+);`
+
 8. Crie a a tabela **senhas**
 
    `CREATE TABLE  IF NOT EXISTS senhas (
@@ -52,4 +62,4 @@ Pode-se obter a lista completa de comandos acessando o arquivo [criarBanco.sql](
 
 ## Executar
 
-Para executar o sistema no netbeans basta definir **_interfaces.Note_** como a classe principal e clicar F6, ou Menu Executar e opção Executar.
+Para executar o sistema no netbeans basta definir **_interfaces.Login_** como a classe principal e clicar F6, ou Menu Executar e opção Executar.
