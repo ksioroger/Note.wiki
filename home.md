@@ -42,26 +42,36 @@ Pode-se obter a lista completa de comandos acessando o arquivo [criarBanco.sql](
 
 8. Crie a a tabela **usuarios**
 
-   `CREATE TABLE  IF NOT EXISTS usuarios (
-	id  INTEGER AUTO_INCREMENT,
-	chave CHAR(16) NOT NULL,
-	usuario VARCHAR(50) NOT NULL,
-	senha VARCHAR(50) NOT NULL,
-	PRIMARY KEY (id)
+   `CREATE TABLE  IF NOT EXISTS senhas (
+  id  INTEGER AUTO_INCREMENT,
+        iduser INTEGER NOT NULL,
+  nome CHAR(30) NOT NULL,
+  usuario VARCHAR(50) NOT NULL,
+  senha VARCHAR(50) NOT NULL,
+  PRIMARY KEY (id)
 );`
 
 8. Crie a a tabela **senhas**
 
    `CREATE TABLE  IF NOT EXISTS senhas (
-	id  INTEGER AUTO_INCREMENT,
-	nome CHAR(30) NOT NULL,
-	usuario VARCHAR(50) NOT NULL,
-	senha VARCHAR(50) NOT NULL,
-	PRIMARY KEY (id)
+  id  INTEGER AUTO_INCREMENT,
+        iduser INTEGER NOT NULL,
+  nome CHAR(30) NOT NULL,
+  usuario VARCHAR(50) NOT NULL,
+  senha VARCHAR(50) NOT NULL,
+  PRIMARY KEY (id)
 );`
 
 ## Executar
 
 Para executar o sistema no netbeans basta definir **_interfaces.Login_** como a classe principal e clicar F6, ou Menu Executar e opção Executar.
 
-Caso deseje apenas executar o software sem a necessidade de uma IDE, pode-se usar o projeto já compilado em **_.jar_**, que se encontra em **_/dist/_**, pode se obter apenas o arquivo [Note.jar](https://github.com/ksioroger/Note/raw/master/dist/Note.jar), caso prefira é possível baixar um arquivo **_.zip_** que contém o **_.jar_** [aqui](https://github.com/ksioroger/Note/raw/master/dist/Note.zip).
+Pode se ainda encontrar o projeto já compilado em **_.jar_** ou **_.zip_** para execução online ou offline, é fortemente recomendado neste caso baixar o arquivo **_.zip_**.
+
+### Executar offline(localhost ou banco de dados na mesma rede)
+
+Caso deseje apenas executar o software sem a necessidade de uma IDE, pode-se usar o projeto já compilado em **_.jar_**, que se encontra em **_Note/src/Executável/Offline/_**, obtenha apenas o arquivo [Note.jar](https://github.com/ksioroger/Note/raw/master/src/Execut%C3%A1vel/Offline/Note.jar), caso prefira é possível baixar um arquivo **_.zip_** que contém o **_.jar_** [aqui](https://github.com/ksioroger/Note/raw/master/src/Execut%C3%A1vel/Offline/Note_F5enha_Offline_LocalHost.zip).
+
+### Executar com banco de dados on-line
+
+Caso deseje apenas executar o software sem a necessidade de uma IDE e sem a necessidade de instalação e configuração do banco de dados, pode-se usar o projeto já compilado em **_.jar_**, que se encontra em **_Note/src/Executável/Online/_**, obtenha apenas o arquivo [Note.jar](https://github.com/ksioroger/Note/raw/master/src/Execut%C3%A1vel/Online/Note.jar), caso prefira é possível baixar um arquivo **_.zip_** que contém o **_.jar_** [aqui](https://github.com/ksioroger/Note/raw/master/src/Execut%C3%A1vel/Online/Note_F5enha_Online.zip).
