@@ -68,6 +68,11 @@ Para executar o sistema no netbeans basta definir **_interfaces.Login_** como a 
 
 Pode se ainda encontrar o projeto já compilado em **_.jar_** ou **_.zip_** para execução online ou offline, é fortemente recomendado neste caso baixar o arquivo **_.zip_**.
 
+### Conector do banco de dados
+
+Caso escolha apenas executar pode ser necessário adicionar o conector do banco de dados, ele pode ser obtido [aqui](https://github.com/ksioroger/Note/raw/master/src/Execut%C3%A1vel/mysql-connector-java-5.1.42-bin.jar),
+ele deve ser colocado no endereço a seguir **_C:\arquivos de programas\Java\jre1.8.0_151\lib\ext_**, onde **jre1.8.0_151** representa a versão do JRE(Java Runtime Environment), ele pode ser diferente do modelo citado, caso não encontre a pasta **Java** em seu sistema é pelo fato de não ter o Java instalado em seu sistema, acesse a página de [download](https://www.java.com/pt_BR/download/) do Java, instale o Java e cole o conector na pasta como recomendado acima.
+
 ### Executar offline(localhost ou banco de dados na mesma rede)
 
 Caso deseje apenas executar o software sem a necessidade de uma IDE, pode-se usar o projeto já compilado em **_.jar_**, que se encontra em **_Note/src/Executável/Offline/_**, obtenha apenas o arquivo [Note.jar](https://github.com/ksioroger/Note/raw/master/src/Execut%C3%A1vel/Offline/Note.jar), caso prefira é possível baixar um arquivo **_.zip_** que contém o **_.jar_** [aqui](https://github.com/ksioroger/Note/raw/master/src/Execut%C3%A1vel/Offline/Note_F5enha_Offline_LocalHost.zip).
