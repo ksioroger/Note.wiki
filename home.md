@@ -70,11 +70,11 @@ Pode se ainda encontrar o projeto já compilado em **_.jar_** ou **_.zip_** para
 
 ### Executar offline(localhost ou banco de dados na mesma rede)
 
-Caso deseje apenas executar o software sem a necessidade de uma IDE, pode-se usar o projeto já compilado em **_.jar_**, que se encontra em **_Note/src/Executável/Offline/_**, obtenha apenas o arquivo [Note.jar](https://github.com/ksioroger/Note/raw/master/src/executavel/offline/Note_F5enha_Offline_Localhost.jar), caso prefira é possível baixar um arquivo **_.zip_** que contém o **_.jar_** [aqui](https://github.com/ksioroger/Note/raw/master/src/executavel/offline/Note_F5enha_Offline_Localhost.zip).
+Caso deseje apenas executar o software sem a necessidade de uma IDE, pode-se usar o projeto já compilado é possível baixar um arquivo **_.zip_** que contém o **_.jar_** [aqui](https://github.com/ksioroger/Note/raw/master/src/executavel/offline/Note_F5enha_Offline_Localhost.zip).
 
 ### Executar com banco de dados on-line
 
-Caso deseje apenas executar o software sem a necessidade de uma IDE e sem a necessidade de instalação e configuração do banco de dados, pode-se usar o projeto já compilado em **_.jar_**, que se encontra em **_Note/src/Executável/Online/_**, obtenha apenas o arquivo [Note.jar](https://github.com/ksioroger/Note/raw/master/src/executavel/online/Note_F5enha_Online.jar), caso prefira é possível baixar um arquivo **_.zip_** que contém o **_.jar_** [aqui](https://github.com/ksioroger/Note/raw/master/src/executavel/online/Note_F5enha_Online.zip).
+Caso deseje apenas executar o software sem a necessidade de uma IDE e sem a necessidade de instalação e configuração do banco de dados, pode-se usar o projeto já compilado é possível baixar um arquivo **_.zip_** que contém o **_.jar_** [aqui](https://github.com/ksioroger/Note/raw/master/src/executavel/online/Note_F5enha_Online.zip).
 
 ### Conector do banco de dados
 
